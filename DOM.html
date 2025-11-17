@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tutorial</title>
+    <style>
+        .alert {
+            color: aqua;
+            background: green;
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="heading">Welcome</h1>
+        <p>Hello</p>
+    </header>
+    <p>Let's create a div</p>
+    <script>
+        /* Step one: Creating a div and adding it to the document */
+        let div = document.createElement('div');
+        div.id = "Paragraph"
+        div.class = "alert";
+        div.innerHTML = "<p>Congrats!You have created a div.</p>";
+        document.body.append(div);
+        /* Step two: Modifying an HTML element */
+        let heading = document.getElementbyId("heading");
+        heading.innerHTML = '&#128512';
+        /* Step three: Modifying another HTML element */
+        document.querySelector('header p').innerHTML = "<strong>Good job!</strong>"
+    </script>
+</body>
+
+</html>
